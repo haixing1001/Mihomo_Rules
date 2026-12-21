@@ -2,7 +2,7 @@
 +.steamserver.net
 emby2.yun139.dpdns.org
 emby.yun139.dpdns.org
-
++.cmvideo.cn
 # GitHub 反代 CDN
 +.gh-proxy.com
 +.gh.con.sh
